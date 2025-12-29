@@ -1,0 +1,16 @@
+/* ==UserStyle==
+@name           Unhook YouTube Layout Fix
+@namespace      https://khalila.dev
+@version        1.0.0
+@description    Applies layout fixes, such as restoring the visibility of Latest/Popular videos when using the Unhook YouTube extension.
+@author         Khalila Gazal
+@homepageURL    https://github.com/khaliladev/youtube-unhook-fix/
+@license        MIT
+@preprocessor   default
+==/UserStyle== */
+
+@-moz-document url-prefix("https://www.youtube.com/") {
+    #wrapper {
+        margin-bottom: 5rem;
+    }
+}
